@@ -1,0 +1,36 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
+
+# Poetry specific files (optional, depending on project type)
+# The poetry.lock file should generally be committed for applications to ensure consistent dependency versions.
+# For libraries, you might choose to ignore it if you want consumers to resolve their own dependencies.
+# poetry.lock
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Miscellaneous
+.DS_Store
+Thumbs.db

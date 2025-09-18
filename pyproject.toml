@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "aitiguru-ta"
+version = "0.1.0"
+description = ""
+authors = ["deaddrunkspirit <dedrsp@gmail.com>"]
+readme = "README.md"
+packages = [
+    { include = "app", from = "src" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+sqlalchemy = "^2.0.43"
+fastapi = "^0.116.1"
+alembic = "^1.16.5"
+pytest = "^8.4.2"
+psycopg2-binary = "^2.9.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

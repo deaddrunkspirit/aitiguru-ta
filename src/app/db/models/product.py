@@ -9,7 +9,6 @@ class Product(Base):
     
     id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
     name: Mapped[str]
-    quantity: Mapped[int]
     price: Mapped[float]
 
     category_id: Mapped[int] = mapped_column(

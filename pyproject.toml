@@ -13,12 +13,14 @@ python = "^3.12"
 sqlalchemy = "^2.0.43"
 fastapi = "^0.116.1"
 alembic = "^1.16.5"
-pytest = "^8.4.2"
 psycopg2-binary = "^2.9.10"
+uvicorn = "^0.36.0"
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
 pythonpath = ["src"]
+
+[tool.poetry.scripts]
+start = "app.main:main"
 
 [build-system]
 requires = ["poetry-core"]

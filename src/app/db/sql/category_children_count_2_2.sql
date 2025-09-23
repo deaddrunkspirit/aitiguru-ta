@@ -1,8 +1,7 @@
 SELECT
-  p.id,
-  p.name,
+  c.name,
   COUNT(child.id) AS children_count
-FROM categories p
-LEFT JOIN categories child ON child.parent_id = p.id
-GROUP BY p.id, p.name
-ORDER BY children_count DESC;
+FROM categories c
+LEFT JOIN categories child ON child.parent_id = c.id
+GROUP BY c.id, c.name
+
